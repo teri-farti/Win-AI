@@ -1,4 +1,4 @@
-# Win‑AI — Simple Gemini Interface for Windows
+# Win‑AI - Simple Gemini Interface for Windows
 
 ![Python 3.12](https://img.shields.io/badge/Python%203.12-3776AB?style=flat&logo=python&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
