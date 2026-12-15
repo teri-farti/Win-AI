@@ -1,7 +1,4 @@
 # Byte-compiled / optimized / DLL files
-*
-!Win-AI-v1.4.3.py
-!.gitignore
 
 __pycache__/
 *.py[codz]
@@ -9,8 +6,6 @@ __pycache__/
 .git/
 .idea/
 output/
-images.ico
-images.png
 settings.json
 Win-AI-v1.4.3.spec
 
@@ -42,6 +37,7 @@ MANIFEST
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
+!Win-AI.spec
 
 # Installer logs
 pip-log.txt
@@ -216,3 +212,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Win-AI local runtime and credentials
+venv*/
+.venv/
+.uv-cache/
+.uv-python/
+settings.json
